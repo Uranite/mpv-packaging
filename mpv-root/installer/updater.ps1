@@ -342,7 +342,7 @@ function Check-GetFFmpeg() {
     [xml]$doc = Get-Content $file
     if ($doc.settings.getffmpeg -eq "unset") {
         Write-Host "FFmpeg doesn't exist. " -ForegroundColor Green -NoNewline
-        $result = Read-KeyOrTimeout "Proceed with downloading? [y/N] (default=n)" "N"
+        $result = Read-KeyOrTimeout "Proceed with downloading? [y/N] (default=N)" "N"
         Write-Host ""
         if ($result -eq 'Y') {
             $get_ffmpeg = "true"
@@ -397,7 +397,7 @@ function Upgrade-Mpv {
     }
     else {
         Write-Host "mpv doesn't exist. " -ForegroundColor Green -NoNewline
-        $result = Read-KeyOrTimeout "Proceed with downloading? [Y/n] (default=y)" "Y"
+        $result = Read-KeyOrTimeout "Proceed with downloading? [Y/n] (default=Y)" "Y"
         Write-Host ""
 
         if ($result -eq 'Y') {
@@ -448,7 +448,7 @@ function Upgrade-Ytplugin {
     }
     else {
         Write-Host "ytdlp or youtube-dl doesn't exist. " -ForegroundColor Green -NoNewline
-        $result = Read-KeyOrTimeout "Proceed with downloading? [y/N] (default=n)" "N"
+        $result = Read-KeyOrTimeout "Proceed with downloading? [y/N] (default=N)" "N"
         Write-Host ""
 
         if ($result -eq 'Y') {
